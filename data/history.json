@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:28:11.612Z",
+  "updatedAt": "2026-12-03T17:44:33.643Z",
   "note": "Historico diario de Core Web Vitals. Se acumula automaticamente en cada corrida del workflow (una entrada por URL/estrategia/dia). Empieza a llenarse desde la primera corrida.",
   "entries": [
     {
@@ -12168,6 +12168,150 @@
       "score": 88,
       "lcp": 2626,
       "tbt": 221,
+      "cls": 0.10618871926216983
+    },
+    {
+      "date": "2026-12-03",
+      "id": "arriendo-preprod",
+      "label": "Arriendo (Pre-prod)",
+      "env": "preprod",
+      "type": "listado",
+      "strategy": "desktop",
+      "score": 100,
+      "lcp": 206,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "arriendo-preprod",
+      "label": "Arriendo (Pre-prod)",
+      "env": "preprod",
+      "type": "listado",
+      "strategy": "mobile",
+      "score": 100,
+      "lcp": 761,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "arriendo-prod",
+      "label": "Arriendo",
+      "env": "prod",
+      "type": "listado",
+      "strategy": "desktop",
+      "score": 87,
+      "lcp": 1719,
+      "tbt": 189,
+      "cls": 0.05806999968363713
+    },
+    {
+      "date": "2026-12-03",
+      "id": "arriendo-prod",
+      "label": "Arriendo",
+      "env": "prod",
+      "type": "listado",
+      "strategy": "mobile",
+      "score": 42,
+      "lcp": 6826,
+      "tbt": 1714,
+      "cls": 0.1055477091219255
+    },
+    {
+      "date": "2026-12-03",
+      "id": "home-preprod",
+      "label": "Home (Pre-prod)",
+      "env": "preprod",
+      "type": "home",
+      "strategy": "desktop",
+      "score": 100,
+      "lcp": 206,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "home-preprod",
+      "label": "Home (Pre-prod)",
+      "env": "preprod",
+      "type": "home",
+      "strategy": "mobile",
+      "score": 100,
+      "lcp": 766,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "home-prod",
+      "label": "Home",
+      "env": "prod",
+      "type": "home",
+      "strategy": "desktop",
+      "score": 56,
+      "lcp": 2354,
+      "tbt": 824,
+      "cls": 0.005335883337317715
+    },
+    {
+      "date": "2026-12-03",
+      "id": "home-prod",
+      "label": "Home",
+      "env": "prod",
+      "type": "home",
+      "strategy": "mobile",
+      "score": 38,
+      "lcp": 12878,
+      "tbt": 894,
+      "cls": 0.004186755150911374
+    },
+    {
+      "date": "2026-12-03",
+      "id": "venta-preprod",
+      "label": "Venta (Pre-prod)",
+      "env": "preprod",
+      "type": "listado",
+      "strategy": "desktop",
+      "score": 100,
+      "lcp": 408,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "venta-preprod",
+      "label": "Venta (Pre-prod)",
+      "env": "preprod",
+      "type": "listado",
+      "strategy": "mobile",
+      "score": 100,
+      "lcp": 769,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-03",
+      "id": "venta-prod",
+      "label": "Venta",
+      "env": "prod",
+      "type": "listado",
+      "strategy": "desktop",
+      "score": 71,
+      "lcp": 1998,
+      "tbt": 409,
+      "cls": 0.057724811510414746
+    },
+    {
+      "date": "2026-12-03",
+      "id": "venta-prod",
+      "label": "Venta",
+      "env": "prod",
+      "type": "listado",
+      "strategy": "mobile",
+      "score": 80,
+      "lcp": 2027,
+      "tbt": 473,
       "cls": 0.10618871926216983
     }
   ]
