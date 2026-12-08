@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T22:35:34.248Z",
+  "generatedAt": "2026-12-08T04:46:54.416Z",
   "source": "Consolidado: PageSpeed + Clarity + Nielsen",
   "basedOn": {
-    "psiGeneratedAt": "2026-12-06T22:35:27.165Z",
-    "clarityGeneratedAt": "2026-12-06T22:35:27.278Z"
+    "psiGeneratedAt": "2026-12-08T04:46:46.841Z",
+    "clarityGeneratedAt": "2026-12-08T04:46:46.879Z"
   },
   "counts": {
     "p1": 2,
@@ -16,8 +16,8 @@
       "id": "R1",
       "priority": 1,
       "type": "tech",
-      "title": "Reducir LCP en Home mobile: 12.5s a <2.5s",
-      "finding": "LCP mobile de 12.5s (umbral bueno: 2.5s). El contenido principal tarda demasiado en aparecer.",
+      "title": "Reducir LCP en Home mobile: 9.3s a <2.5s",
+      "finding": "LCP mobile de 9.3s (umbral bueno: 2.5s). El contenido principal tarda demasiado en aparecer.",
       "tags": [
         "LCP target: <2.5s",
         "H1: Visibilidad estado"
@@ -31,7 +31,7 @@
       "priority": 1,
       "type": "ux",
       "title": "Investigar rage clicks detectados",
-      "finding": "Se detectaron 337 sesiones con rage clicks (clicks repetidos por frustracion). Indica elementos que no responden como el usuario espera.",
+      "finding": "Se detectaron 389 sesiones con rage clicks (clicks repetidos por frustracion). Indica elementos que no responden como el usuario espera.",
       "tags": [
         "Nielsen H1",
         "Nielsen H4",
@@ -46,7 +46,7 @@
       "priority": 2,
       "type": "tech",
       "title": "Corregir errores de script en produccion",
-      "finding": "6887 sesiones con errores de JavaScript. Pueden romper funcionalidades sin que el usuario lo reporte.",
+      "finding": "6952 sesiones con errores de JavaScript. Pueden romper funcionalidades sin que el usuario lo reporte.",
       "tags": [
         "H9: Ayuda a reconocer errores"
       ],
@@ -199,7 +199,7 @@
       "priority": 2,
       "type": "ux",
       "title": "Corregir dead clicks (clicks sin respuesta)",
-      "finding": "7859 sesiones con dead clicks: el usuario hace click en algo que parece interactivo pero no responde.",
+      "finding": "7787 sesiones con dead clicks: el usuario hace click en algo que parece interactivo pero no responde.",
       "tags": [
         "H1: Visibilidad del estado",
         "Ley de Jakob"
@@ -213,7 +213,7 @@
       "priority": 2,
       "type": "ux",
       "title": "Reducir quick backs (retrocesos rapidos)",
-      "finding": "13891 sesiones con quick backs: los usuarios entran a una pagina y regresan de inmediato, senal de que no encontraron lo esperado.",
+      "finding": "13830 sesiones con quick backs: los usuarios entran a una pagina y regresan de inmediato, senal de que no encontraron lo esperado.",
       "tags": [
         "H2: Correspondencia sistema-mundo real"
       ],
@@ -252,9 +252,9 @@
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused JavaScript en Arriendo",
-      "finding": "Ahorro potencial de ~263 KiB detectado por Lighthouse.",
+      "finding": "Ahorro potencial de ~268 KiB detectado por Lighthouse.",
       "tags": [
-        "Ahorro: ~263 KiB"
+        "Ahorro: ~268 KiB"
       ],
       "impact": "medio",
       "effort": "medio",
@@ -277,8 +277,8 @@
       "id": "R13",
       "priority": 3,
       "type": "tech",
-      "title": "Mejorar LCP en Venta mobile: 2.6s",
-      "finding": "LCP mobile de 2.6s esta en zona de mejora (2.5s-4s).",
+      "title": "Mejorar LCP en Venta mobile: 2.8s",
+      "finding": "LCP mobile de 2.8s esta en zona de mejora (2.5s-4s).",
       "tags": [
         "LCP target: <2.5s"
       ],
@@ -291,9 +291,9 @@
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused JavaScript en Venta",
-      "finding": "Ahorro potencial de ~261 KiB detectado por Lighthouse.",
+      "finding": "Ahorro potencial de ~260 KiB detectado por Lighthouse.",
       "tags": [
-        "Ahorro: ~261 KiB"
+        "Ahorro: ~260 KiB"
       ],
       "impact": "medio",
       "effort": "medio",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:35:27.165Z",
+  "generatedAt": "2026-12-08T04:46:46.841Z",
   "source": "PageSpeed Insights API (Lighthouse + CrUX)",
   "targets": [
     {
@@ -12,35 +12,35 @@
         "mobile": {
           "strategy": "mobile",
           "score": {
-            "performance": 64,
+            "performance": 59,
             "accessibility": 85,
             "bestPractices": 88,
             "seo": 92
           },
           "lab": {
-            "fcp": 2105,
-            "lcp": 12538,
-            "tbt": 197,
+            "fcp": 2106,
+            "lcp": 9273,
+            "tbt": 404,
             "cls": 0.003826796135998901,
-            "si": 6476
+            "si": 5405
           },
           "field": {
             "overall": "AVERAGE",
-            "lcp": 2285,
-            "inp": 260,
+            "lcp": 2304,
+            "inp": 261,
             "cls": 0,
-            "fcp": 1489
+            "fcp": 1495
           },
           "opportunities": [
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 334603
+              "savingsBytes": 334601
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 126618
+              "savingsBytes": 126620
             }
           ],
           "audits": {
@@ -85,21 +85,21 @@
         "desktop": {
           "strategy": "desktop",
           "score": {
-            "performance": 65,
+            "performance": 78,
             "accessibility": 85,
             "bestPractices": 92,
             "seo": 92
           },
           "lab": {
-            "fcp": 525,
-            "lcp": 2320,
-            "tbt": 474,
+            "fcp": 526,
+            "lcp": 1586,
+            "tbt": 327,
             "cls": 0.005395843051791286,
-            "si": 1844
+            "si": 1709
           },
           "field": {
             "overall": "FAST",
-            "lcp": 1509,
+            "lcp": 1510,
             "inp": 129,
             "cls": 1,
             "fcp": 1102
@@ -108,12 +108,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 332090
+              "savingsBytes": 332086
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 126704
+              "savingsBytes": 126696
             }
           ],
           "audits": {
@@ -168,35 +168,35 @@
         "mobile": {
           "strategy": "mobile",
           "score": {
-            "performance": 85,
+            "performance": 92,
             "accessibility": 88,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 1067,
-            "lcp": 2490,
-            "tbt": 351,
-            "cls": 0.10618871926216983,
-            "si": 3383
+            "fcp": 1070,
+            "lcp": 2268,
+            "tbt": 181,
+            "cls": 0.10621477552884163,
+            "si": 2618
           },
           "field": {
             "overall": "AVERAGE",
-            "lcp": 1560,
+            "lcp": 1557,
             "inp": 365,
             "cls": 12,
-            "fcp": 1199
+            "fcp": 1196
           },
           "opportunities": [
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 269317
+              "savingsBytes": 274745
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116927
+              "savingsBytes": 116925
             }
           ],
           "audits": {
@@ -241,35 +241,35 @@
         "desktop": {
           "strategy": "desktop",
           "score": {
-            "performance": 65,
-            "accessibility": 84,
+            "performance": 91,
+            "accessibility": 80,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 301,
-            "lcp": 1985,
-            "tbt": 585,
-            "cls": 0.05792387585981304,
-            "si": 1528
+            "fcp": 297,
+            "lcp": 1297,
+            "tbt": 174,
+            "cls": 0.05807881595717819,
+            "si": 1109
           },
           "field": {
             "overall": "AVERAGE",
-            "lcp": 1092,
+            "lcp": 1093,
             "inp": 212,
             "cls": 7,
-            "fcp": 774
+            "fcp": 777
           },
           "opportunities": [
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 269727
+              "savingsBytes": 275139
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116774
+              "savingsBytes": 116775
             }
           ],
           "audits": {
@@ -330,29 +330,29 @@
             "seo": 100
           },
           "lab": {
-            "fcp": 1070,
-            "lcp": 2552,
-            "tbt": 269,
+            "fcp": 1069,
+            "lcp": 2780,
+            "tbt": 262,
             "cls": 0.10618871926216983,
-            "si": 3421
+            "si": 3175
           },
           "field": {
             "overall": "AVERAGE",
-            "lcp": 1690,
-            "inp": 360,
+            "lcp": 1687,
+            "inp": 362,
             "cls": 12,
-            "fcp": 1325
+            "fcp": 1313
           },
           "opportunities": [
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 267328
+              "savingsBytes": 266690
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116910
+              "savingsBytes": 116907
             }
           ],
           "audits": {
@@ -397,35 +397,35 @@
         "desktop": {
           "strategy": "desktop",
           "score": {
-            "performance": 60,
-            "accessibility": 84,
+            "performance": 77,
+            "accessibility": 80,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 297,
-            "lcp": 2365,
-            "tbt": 633,
-            "cls": 0.05752921357268272,
-            "si": 1804
+            "fcp": 296,
+            "lcp": 1361,
+            "tbt": 375,
+            "cls": 0.05814853041992989,
+            "si": 1528
           },
           "field": {
             "overall": "FAST",
-            "lcp": 1227,
+            "lcp": 1252,
             "inp": 198,
             "cls": 6,
-            "fcp": 828
+            "fcp": 826
           },
           "opportunities": [
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 268066
+              "savingsBytes": 266828
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116756
+              "savingsBytes": 116757
             }
           ],
           "audits": {
@@ -486,109 +486,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 754,
-            "lcp": 754,
+            "fcp": 756,
+            "lcp": 756,
             "tbt": 0,
             "cls": 0,
-            "si": 754
-          },
-          "field": null,
-          "opportunities": [],
-          "audits": {
-            "color-contrast": {
-              "score": 0,
-              "title": "Background and foreground colors do not have a sufficient contrast ratio."
-            },
-            "meta-viewport": {
-              "score": 1,
-              "title": "`[user-scalable=\"no\"]` is not used in the `<meta name=\"viewport\">` element and the `[maximum-scale]` attribute is not less than 5."
-            },
-            "document-title": {
-              "score": 1,
-              "title": "Document has a `<title>` element"
-            },
-            "heading-order": {
-              "score": 1,
-              "title": "Heading elements appear in a sequentially-descending order"
-            },
-            "errors-in-console": {
-              "score": 0,
-              "title": "Browser errors were logged to the console"
-            },
-            "is-crawlable": {
-              "score": 1,
-              "title": "Page isn’t blocked from indexing"
-            }
-          }
-        },
-        "desktop": {
-          "strategy": "desktop",
-          "score": {
-            "performance": 100,
-            "accessibility": 87,
-            "bestPractices": 96,
-            "seo": 80
-          },
-          "lab": {
-            "fcp": 206,
-            "lcp": 206,
-            "tbt": 0,
-            "cls": 0,
-            "si": 206
-          },
-          "field": null,
-          "opportunities": [],
-          "audits": {
-            "color-contrast": {
-              "score": 0,
-              "title": "Background and foreground colors do not have a sufficient contrast ratio."
-            },
-            "meta-viewport": {
-              "score": 1,
-              "title": "`[user-scalable=\"no\"]` is not used in the `<meta name=\"viewport\">` element and the `[maximum-scale]` attribute is not less than 5."
-            },
-            "document-title": {
-              "score": 1,
-              "title": "Document has a `<title>` element"
-            },
-            "heading-order": {
-              "score": 1,
-              "title": "Heading elements appear in a sequentially-descending order"
-            },
-            "errors-in-console": {
-              "score": 0,
-              "title": "Browser errors were logged to the console"
-            },
-            "is-crawlable": {
-              "score": 1,
-              "title": "Page isn’t blocked from indexing"
-            }
-          }
-        }
-      },
-      "error": null
-    },
-    {
-      "id": "arriendo-preprod",
-      "label": "Arriendo (Pre-prod)",
-      "url": "https://pre.ciencuadras.com/arriendo",
-      "env": "preprod",
-      "type": "listado",
-      "strategies": {
-        "mobile": {
-          "strategy": "mobile",
-          "score": {
-            "performance": 100,
-            "accessibility": 87,
-            "bestPractices": 96,
-            "seo": 80
-          },
-          "lab": {
-            "fcp": 785,
-            "lcp": 785,
-            "tbt": 0,
-            "cls": 0,
-            "si": 785
+            "si": 756
           },
           "field": null,
           "opportunities": [],
@@ -667,6 +569,104 @@
       "error": null
     },
     {
+      "id": "arriendo-preprod",
+      "label": "Arriendo (Pre-prod)",
+      "url": "https://pre.ciencuadras.com/arriendo",
+      "env": "preprod",
+      "type": "listado",
+      "strategies": {
+        "mobile": {
+          "strategy": "mobile",
+          "score": {
+            "performance": 100,
+            "accessibility": 87,
+            "bestPractices": 96,
+            "seo": 80
+          },
+          "lab": {
+            "fcp": 755,
+            "lcp": 755,
+            "tbt": 0,
+            "cls": 0,
+            "si": 755
+          },
+          "field": null,
+          "opportunities": [],
+          "audits": {
+            "color-contrast": {
+              "score": 0,
+              "title": "Background and foreground colors do not have a sufficient contrast ratio."
+            },
+            "meta-viewport": {
+              "score": 1,
+              "title": "`[user-scalable=\"no\"]` is not used in the `<meta name=\"viewport\">` element and the `[maximum-scale]` attribute is not less than 5."
+            },
+            "document-title": {
+              "score": 1,
+              "title": "Document has a `<title>` element"
+            },
+            "heading-order": {
+              "score": 1,
+              "title": "Heading elements appear in a sequentially-descending order"
+            },
+            "errors-in-console": {
+              "score": 0,
+              "title": "Browser errors were logged to the console"
+            },
+            "is-crawlable": {
+              "score": 1,
+              "title": "Page isn’t blocked from indexing"
+            }
+          }
+        },
+        "desktop": {
+          "strategy": "desktop",
+          "score": {
+            "performance": 100,
+            "accessibility": 87,
+            "bestPractices": 96,
+            "seo": 80
+          },
+          "lab": {
+            "fcp": 204,
+            "lcp": 204,
+            "tbt": 0,
+            "cls": 0,
+            "si": 204
+          },
+          "field": null,
+          "opportunities": [],
+          "audits": {
+            "color-contrast": {
+              "score": 0,
+              "title": "Background and foreground colors do not have a sufficient contrast ratio."
+            },
+            "meta-viewport": {
+              "score": 1,
+              "title": "`[user-scalable=\"no\"]` is not used in the `<meta name=\"viewport\">` element and the `[maximum-scale]` attribute is not less than 5."
+            },
+            "document-title": {
+              "score": 1,
+              "title": "Document has a `<title>` element"
+            },
+            "heading-order": {
+              "score": 1,
+              "title": "Heading elements appear in a sequentially-descending order"
+            },
+            "errors-in-console": {
+              "score": 0,
+              "title": "Browser errors were logged to the console"
+            },
+            "is-crawlable": {
+              "score": 1,
+              "title": "Page isn’t blocked from indexing"
+            }
+          }
+        }
+      },
+      "error": null
+    },
+    {
       "id": "venta-preprod",
       "label": "Venta (Pre-prod)",
       "url": "https://pre.ciencuadras.com/venta",
@@ -682,11 +682,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 758,
-            "lcp": 758,
+            "fcp": 755,
+            "lcp": 755,
             "tbt": 0,
             "cls": 0,
-            "si": 758
+            "si": 755
           },
           "field": null,
           "opportunities": [],
