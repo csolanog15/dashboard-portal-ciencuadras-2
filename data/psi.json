@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:59:48.802Z",
+  "generatedAt": "2026-12-25T21:02:51.904Z",
   "source": "PageSpeed Insights API (Lighthouse + CrUX)",
   "targets": [
     {
@@ -12,17 +12,17 @@
         "mobile": {
           "strategy": "mobile",
           "score": {
-            "performance": 65,
+            "performance": 60,
             "accessibility": 85,
             "bestPractices": 88,
             "seo": 92
           },
           "lab": {
-            "fcp": 2134,
-            "lcp": 9319,
-            "tbt": 242,
-            "cls": 0.004731683927636118,
-            "si": 5300
+            "fcp": 2106,
+            "lcp": 8960,
+            "tbt": 386,
+            "cls": 0.004186755150911374,
+            "si": 5366
           },
           "field": {
             "overall": "AVERAGE",
@@ -35,12 +35,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 336434
+              "savingsBytes": 338501
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 126447
+              "savingsBytes": 126795
             }
           ],
           "audits": {
@@ -85,17 +85,17 @@
         "desktop": {
           "strategy": "desktop",
           "score": {
-            "performance": 85,
-            "accessibility": 85,
+            "performance": 92,
+            "accessibility": 89,
             "bestPractices": 92,
-            "seo": 92
+            "seo": 100
           },
           "lab": {
-            "fcp": 525,
-            "lcp": 1525,
-            "tbt": 223,
-            "cls": 0.008263295141875713,
-            "si": 1691
+            "fcp": 526,
+            "lcp": 1509,
+            "tbt": 101,
+            "cls": 0.008295785513196409,
+            "si": 1557
           },
           "field": {
             "overall": "FAST",
@@ -108,18 +108,18 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 336051
+              "savingsBytes": 338407
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 126873
+              "savingsBytes": 126529
             }
           ],
           "audits": {
             "image-alt": {
-              "score": 0,
-              "title": "Image elements do not have `[alt]` attributes"
+              "score": 1,
+              "title": "Image elements have `[alt]` attributes"
             },
             "color-contrast": {
               "score": 0,
@@ -168,17 +168,17 @@
         "mobile": {
           "strategy": "mobile",
           "score": {
-            "performance": 92,
+            "performance": 86,
             "accessibility": 88,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 1074,
-            "lcp": 2034,
-            "tbt": 187,
-            "cls": 0.10618871926216983,
-            "si": 3467
+            "fcp": 1098,
+            "lcp": 2402,
+            "tbt": 348,
+            "cls": 0.10624976246109309,
+            "si": 2959
           },
           "field": {
             "overall": "AVERAGE",
@@ -191,12 +191,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 275254
+              "savingsBytes": 269845
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 117001
+              "savingsBytes": 117008
             }
           ],
           "audits": {
@@ -241,17 +241,17 @@
         "desktop": {
           "strategy": "desktop",
           "score": {
-            "performance": 89,
+            "performance": 77,
             "accessibility": 80,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 295,
-            "lcp": 1229,
-            "tbt": 207,
-            "cls": 0.05768076313137145,
-            "si": 1210
+            "fcp": 294,
+            "lcp": 1330,
+            "tbt": 385,
+            "cls": 0.05792387585981304,
+            "si": 1701
           },
           "field": {
             "overall": "AVERAGE",
@@ -264,12 +264,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 246891
+              "savingsBytes": 270189
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116758
+              "savingsBytes": 116855
             }
           ],
           "audits": {
@@ -324,17 +324,17 @@
         "mobile": {
           "strategy": "mobile",
           "score": {
-            "performance": 74,
+            "performance": 76,
             "accessibility": 88,
             "bestPractices": 100,
             "seo": 100
           },
           "lab": {
-            "fcp": 1069,
-            "lcp": 4727,
-            "tbt": 233,
-            "cls": 0.10626261690838117,
-            "si": 3560
+            "fcp": 1084,
+            "lcp": 4577,
+            "tbt": 203,
+            "cls": 0.1055477091219255,
+            "si": 3502
           },
           "field": {
             "overall": "AVERAGE",
@@ -347,12 +347,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 249711
+              "savingsBytes": 266539
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116972
+              "savingsBytes": 116983
             }
           ],
           "audits": {
@@ -403,11 +403,11 @@
             "seo": 100
           },
           "lab": {
-            "fcp": 293,
-            "lcp": 1247,
-            "tbt": 179,
-            "cls": 0.0596153712372593,
-            "si": 1236
+            "fcp": 294,
+            "lcp": 1295,
+            "tbt": 181,
+            "cls": 0.05811346786514465,
+            "si": 1265
           },
           "field": {
             "overall": "FAST",
@@ -420,12 +420,12 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "savingsBytes": 271899
+              "savingsBytes": 268552
             },
             {
               "id": "unused-css-rules",
               "title": "Reduce unused CSS",
-              "savingsBytes": 116827
+              "savingsBytes": 116740
             }
           ],
           "audits": {
@@ -530,11 +530,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 235,
-            "lcp": 235,
+            "fcp": 204,
+            "lcp": 204,
             "tbt": 0,
             "cls": 0,
-            "si": 235
+            "si": 204
           },
           "field": null,
           "opportunities": [],
@@ -584,11 +584,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 762,
-            "lcp": 762,
+            "fcp": 757,
+            "lcp": 757,
             "tbt": 0,
             "cls": 0,
-            "si": 762
+            "si": 757
           },
           "field": null,
           "opportunities": [],
@@ -628,11 +628,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 215,
-            "lcp": 215,
+            "fcp": 204,
+            "lcp": 204,
             "tbt": 0,
             "cls": 0,
-            "si": 215
+            "si": 204
           },
           "field": null,
           "opportunities": [],
@@ -682,11 +682,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 758,
-            "lcp": 758,
+            "fcp": 756,
+            "lcp": 756,
             "tbt": 0,
             "cls": 0,
-            "si": 758
+            "si": 756
           },
           "field": null,
           "opportunities": [],
@@ -726,11 +726,11 @@
             "seo": 80
           },
           "lab": {
-            "fcp": 212,
-            "lcp": 212,
+            "fcp": 204,
+            "lcp": 204,
             "tbt": 0,
             "cls": 0,
-            "si": 238
+            "si": 204
           },
           "field": null,
           "opportunities": [],
