@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T00:24:51.741Z",
+  "generatedAt": "2026-12-29T22:00:58.196Z",
   "source": "Consolidado: PageSpeed + Clarity + Nielsen",
   "basedOn": {
-    "psiGeneratedAt": "2026-12-29T00:24:40.723Z",
-    "clarityGeneratedAt": "2026-12-29T00:24:40.763Z"
+    "psiGeneratedAt": "2026-12-29T22:00:50.754Z",
+    "clarityGeneratedAt": "2026-12-29T22:00:50.798Z"
   },
   "counts": {
-    "p1": 2,
-    "p2": 12,
-    "p3": 8,
+    "p1": 4,
+    "p2": 13,
+    "p3": 7,
     "p4": 0
   },
   "recommendations": [
@@ -16,8 +16,8 @@
       "id": "R1",
       "priority": 1,
       "type": "tech",
-      "title": "Reducir LCP en Home mobile: 4.6s a <2.5s",
-      "finding": "LCP mobile de 4.6s (umbral bueno: 2.5s). El contenido principal tarda demasiado en aparecer.",
+      "title": "Reducir LCP en Home mobile: 4.5s a <2.5s",
+      "finding": "LCP mobile de 4.5s (umbral bueno: 2.5s). El contenido principal tarda demasiado en aparecer.",
       "tags": [
         "LCP target: <2.5s",
         "H1: Visibilidad estado"
@@ -27,11 +27,39 @@
       "recommendation": "Imagenes responsivas (srcset WebP/AVIF), preload del LCP, critical CSS inline, eliminar recursos sin usar"
     },
     {
-      "id": "R18",
+      "id": "R2",
+      "priority": 1,
+      "type": "tech",
+      "title": "Reducir TBT en Home mobile: 990ms a <200ms",
+      "finding": "TBT mobile de 990ms bloquea el hilo principal. Los usuarios no pueden interactuar durante ese tiempo.",
+      "tags": [
+        "TBT target: <200ms",
+        "H7: Eficiencia de uso"
+      ],
+      "impact": "alto",
+      "effort": "alto",
+      "recommendation": "Code splitting, defer de scripts de terceros, reducir JS sin usar, tree shaking"
+    },
+    {
+      "id": "R9",
+      "priority": 1,
+      "type": "tech",
+      "title": "Reducir LCP en Arriendo mobile: 4.5s a <2.5s",
+      "finding": "LCP mobile de 4.5s (umbral bueno: 2.5s). El contenido principal tarda demasiado en aparecer.",
+      "tags": [
+        "LCP target: <2.5s",
+        "H1: Visibilidad estado"
+      ],
+      "impact": "alto",
+      "effort": "medio",
+      "recommendation": "Imagenes responsivas (srcset WebP/AVIF), preload del LCP, critical CSS inline, eliminar recursos sin usar"
+    },
+    {
+      "id": "R20",
       "priority": 1,
       "type": "ux",
       "title": "Investigar rage clicks detectados",
-      "finding": "Se detectaron 315 sesiones con rage clicks (clicks repetidos por frustracion). Indica elementos que no responden como el usuario espera.",
+      "finding": "Se detectaron 308 sesiones con rage clicks (clicks repetidos por frustracion). Indica elementos que no responden como el usuario espera.",
       "tags": [
         "Nielsen H1",
         "Nielsen H4",
@@ -42,11 +70,11 @@
       "recommendation": "Revisar sesiones en Clarity, identificar el elemento (ej. carrusel) y dar feedback inmediato/estado de carga"
     },
     {
-      "id": "R22",
+      "id": "R24",
       "priority": 2,
       "type": "tech",
       "title": "Corregir errores de script en produccion",
-      "finding": "7443 sesiones con errores de JavaScript. Pueden romper funcionalidades sin que el usuario lo reporte.",
+      "finding": "7924 sesiones con errores de JavaScript. Pueden romper funcionalidades sin que el usuario lo reporte.",
       "tags": [
         "H9: Ayuda a reconocer errores"
       ],
@@ -55,7 +83,21 @@
       "recommendation": "Monitorear y corregir errores JS; agregar manejo de errores y observabilidad"
     },
     {
-      "id": "R4",
+      "id": "R5",
+      "priority": 2,
+      "type": "a11y",
+      "title": "H1 - Visibilidad del estado en Home",
+      "finding": "Imagenes sin texto alternativo: lectores de pantalla no identifican el contenido",
+      "tags": [
+        "H1 - Visibilidad del estado",
+        "Home"
+      ],
+      "impact": "medio",
+      "effort": "bajo",
+      "recommendation": "Agregar atributo alt descriptivo a todas las imagenes"
+    },
+    {
+      "id": "R6",
       "priority": 2,
       "type": "a11y",
       "title": "H8 - Diseno minimalista en Home",
@@ -69,7 +111,7 @@
       "recommendation": "Ajustar colores a ratio minimo 4.5:1 (AA)"
     },
     {
-      "id": "R5",
+      "id": "R7",
       "priority": 2,
       "type": "a11y",
       "title": "H4 - Consistencia y estandares en Home",
@@ -83,7 +125,7 @@
       "recommendation": "Agregar aria-label o texto visible a los botones"
     },
     {
-      "id": "R6",
+      "id": "R8",
       "priority": 2,
       "type": "ux",
       "title": "H9 - Ayuda a reconocer errores en Home",
@@ -97,11 +139,11 @@
       "recommendation": "Revisar y corregir los errores de consola"
     },
     {
-      "id": "R8",
+      "id": "R10",
       "priority": 2,
       "type": "tech",
-      "title": "Corregir CLS en Arriendo mobile: 0.107",
-      "finding": "CLS de 0.107 (umbral bueno: 0.1). Elementos se desplazan al cargar y pueden causar clicks accidentales.",
+      "title": "Corregir CLS en Arriendo mobile: 0.106",
+      "finding": "CLS de 0.106 (umbral bueno: 0.1). Elementos se desplazan al cargar y pueden causar clicks accidentales.",
       "tags": [
         "CLS target: <0.1",
         "H5: Prevencion de errores"
@@ -111,7 +153,7 @@
       "recommendation": "Reservar espacio con aspect-ratio y dimensiones explicitas en imagenes/embeds"
     },
     {
-      "id": "R11",
+      "id": "R13",
       "priority": 2,
       "type": "a11y",
       "title": "H8 - Diseno minimalista en Arriendo",
@@ -125,7 +167,7 @@
       "recommendation": "Ajustar colores a ratio minimo 4.5:1 (AA)"
     },
     {
-      "id": "R12",
+      "id": "R14",
       "priority": 2,
       "type": "a11y",
       "title": "H4 - Consistencia y estandares en Arriendo",
@@ -139,7 +181,7 @@
       "recommendation": "Agregar aria-label o texto visible a los botones"
     },
     {
-      "id": "R13",
+      "id": "R15",
       "priority": 2,
       "type": "tech",
       "title": "Corregir CLS en Venta mobile: 0.106",
@@ -153,7 +195,7 @@
       "recommendation": "Reservar espacio con aspect-ratio y dimensiones explicitas en imagenes/embeds"
     },
     {
-      "id": "R16",
+      "id": "R18",
       "priority": 2,
       "type": "a11y",
       "title": "H8 - Diseno minimalista en Venta",
@@ -167,7 +209,7 @@
       "recommendation": "Ajustar colores a ratio minimo 4.5:1 (AA)"
     },
     {
-      "id": "R17",
+      "id": "R19",
       "priority": 2,
       "type": "a11y",
       "title": "H4 - Consistencia y estandares en Venta",
@@ -181,11 +223,11 @@
       "recommendation": "Agregar aria-label o texto visible a los botones"
     },
     {
-      "id": "R19",
+      "id": "R21",
       "priority": 2,
       "type": "ux",
       "title": "Corregir dead clicks (clicks sin respuesta)",
-      "finding": "7858 sesiones con dead clicks: el usuario hace click en algo que parece interactivo pero no responde.",
+      "finding": "8651 sesiones con dead clicks: el usuario hace click en algo que parece interactivo pero no responde.",
       "tags": [
         "H1: Visibilidad del estado",
         "Ley de Jakob"
@@ -195,11 +237,11 @@
       "recommendation": "Anadir affordances claras: cursor pointer solo en interactivos, loading states, feedback visual"
     },
     {
-      "id": "R20",
+      "id": "R22",
       "priority": 2,
       "type": "ux",
       "title": "Reducir quick backs (retrocesos rapidos)",
-      "finding": "15473 sesiones con quick backs: los usuarios entran a una pagina y regresan de inmediato, senal de que no encontraron lo esperado.",
+      "finding": "16127 sesiones con quick backs: los usuarios entran a una pagina y regresan de inmediato, senal de que no encontraron lo esperado.",
       "tags": [
         "H2: Correspondencia sistema-mundo real"
       ],
@@ -208,46 +250,33 @@
       "recommendation": "Alinear expectativa del enlace con el contenido de destino; revisar titulos y previews"
     },
     {
-      "id": "R2",
-      "priority": 3,
-      "type": "tech",
-      "title": "Reduce unused JavaScript en Home",
-      "finding": "Ahorro potencial de ~330 KiB detectado por Lighthouse.",
-      "tags": [
-        "Ahorro: ~330 KiB"
-      ],
-      "impact": "medio",
-      "effort": "medio",
-      "recommendation": null
-    },
-    {
       "id": "R3",
       "priority": 3,
       "type": "tech",
-      "title": "Reduce unused CSS en Home",
-      "finding": "Ahorro potencial de ~123 KiB detectado por Lighthouse.",
+      "title": "Reduce unused JavaScript en Home",
+      "finding": "Ahorro potencial de ~329 KiB detectado por Lighthouse.",
       "tags": [
-        "Ahorro: ~123 KiB"
+        "Ahorro: ~329 KiB"
       ],
       "impact": "medio",
       "effort": "medio",
       "recommendation": null
     },
     {
-      "id": "R7",
+      "id": "R4",
       "priority": 3,
       "type": "tech",
-      "title": "Mejorar LCP en Arriendo mobile: 2.9s",
-      "finding": "LCP mobile de 2.9s esta en zona de mejora (2.5s-4s).",
+      "title": "Reduce unused CSS en Home",
+      "finding": "Ahorro potencial de ~124 KiB detectado por Lighthouse.",
       "tags": [
-        "LCP target: <2.5s"
+        "Ahorro: ~124 KiB"
       ],
       "impact": "medio",
       "effort": "medio",
-      "recommendation": "Optimizar imagen hero y priorizar carga above-the-fold"
+      "recommendation": null
     },
     {
-      "id": "R9",
+      "id": "R11",
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused JavaScript en Arriendo",
@@ -260,7 +289,7 @@
       "recommendation": null
     },
     {
-      "id": "R10",
+      "id": "R12",
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused CSS en Arriendo",
@@ -273,20 +302,20 @@
       "recommendation": null
     },
     {
-      "id": "R14",
+      "id": "R16",
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused JavaScript en Venta",
-      "finding": "Ahorro potencial de ~261 KiB detectado por Lighthouse.",
+      "finding": "Ahorro potencial de ~260 KiB detectado por Lighthouse.",
       "tags": [
-        "Ahorro: ~261 KiB"
+        "Ahorro: ~260 KiB"
       ],
       "impact": "medio",
       "effort": "medio",
       "recommendation": null
     },
     {
-      "id": "R15",
+      "id": "R17",
       "priority": 3,
       "type": "tech",
       "title": "Reduce unused CSS en Venta",
@@ -299,11 +328,11 @@
       "recommendation": null
     },
     {
-      "id": "R21",
+      "id": "R23",
       "priority": 3,
       "type": "ux",
       "title": "Revisar excessive scroll",
-      "finding": "452 sesiones con scroll excesivo: los usuarios buscan contenido que no encuentran facilmente.",
+      "finding": "490 sesiones con scroll excesivo: los usuarios buscan contenido que no encuentran facilmente.",
       "tags": [
         "H6: Reconocer antes que recordar"
       ],

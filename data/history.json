@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:24:51.800Z",
+  "updatedAt": "2026-12-29T22:00:58.329Z",
   "note": "Historico diario de Core Web Vitals. Se acumula automaticamente en cada corrida del workflow (una entrada por URL/estrategia/dia). Empieza a llenarse desde la primera corrida.",
   "entries": [
     {
@@ -15634,7 +15634,7 @@
       "type": "listado",
       "strategy": "desktop",
       "score": 100,
-      "lcp": 205,
+      "lcp": 204,
       "tbt": 0,
       "cls": 0
     },
@@ -15646,7 +15646,7 @@
       "type": "listado",
       "strategy": "mobile",
       "score": 100,
-      "lcp": 755,
+      "lcp": 754,
       "tbt": 0,
       "cls": 0
     },
@@ -15656,59 +15656,59 @@
       "label": "Arriendo",
       "env": "prod",
       "type": "listado",
-      "strategy": "desktop",
-      "score": 95,
-      "lcp": 1204,
-      "tbt": 111,
-      "cls": 0.058108198810102596
-    },
-    {
-      "date": "2026-12-29",
-      "id": "arriendo-prod",
-      "label": "Arriendo",
-      "env": "prod",
-      "type": "listado",
-      "strategy": "mobile",
-      "score": 85,
-      "lcp": 2855,
-      "tbt": 317,
-      "cls": 0.10731822729104401
-    },
-    {
-      "date": "2026-12-29",
-      "id": "home-preprod",
-      "label": "Home (Pre-prod)",
-      "env": "preprod",
-      "type": "home",
-      "strategy": "desktop",
-      "score": 100,
-      "lcp": 234,
-      "tbt": 0,
-      "cls": 0
-    },
-    {
-      "date": "2026-12-29",
-      "id": "home-preprod",
-      "label": "Home (Pre-prod)",
-      "env": "preprod",
-      "type": "home",
-      "strategy": "mobile",
-      "score": 100,
-      "lcp": 755,
-      "tbt": 0,
-      "cls": 0
-    },
-    {
-      "date": "2026-12-29",
-      "id": "home-prod",
-      "label": "Home",
-      "env": "prod",
-      "type": "home",
       "strategy": "desktop",
       "score": 88,
-      "lcp": 932,
-      "tbt": 252,
-      "cls": 0.005423228204271123
+      "lcp": 1284,
+      "tbt": 227,
+      "cls": 0.057247861603488104
+    },
+    {
+      "date": "2026-12-29",
+      "id": "arriendo-prod",
+      "label": "Arriendo",
+      "env": "prod",
+      "type": "listado",
+      "strategy": "mobile",
+      "score": 80,
+      "lcp": 4510,
+      "tbt": 113,
+      "cls": 0.10630250142883482
+    },
+    {
+      "date": "2026-12-29",
+      "id": "home-preprod",
+      "label": "Home (Pre-prod)",
+      "env": "preprod",
+      "type": "home",
+      "strategy": "desktop",
+      "score": 100,
+      "lcp": 205,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-29",
+      "id": "home-preprod",
+      "label": "Home (Pre-prod)",
+      "env": "preprod",
+      "type": "home",
+      "strategy": "mobile",
+      "score": 100,
+      "lcp": 759,
+      "tbt": 0,
+      "cls": 0
+    },
+    {
+      "date": "2026-12-29",
+      "id": "home-prod",
+      "label": "Home",
+      "env": "prod",
+      "type": "home",
+      "strategy": "desktop",
+      "score": 75,
+      "lcp": 1589,
+      "tbt": 373,
+      "cls": 0.008235909989395876
     },
     {
       "date": "2026-12-29",
@@ -15717,10 +15717,10 @@
       "env": "prod",
       "type": "home",
       "strategy": "mobile",
-      "score": 74,
-      "lcp": 4590,
-      "tbt": 233,
-      "cls": 0.004731683927636118
+      "score": 55,
+      "lcp": 4534,
+      "tbt": 990,
+      "cls": 0.003826796135998901
     },
     {
       "date": "2026-12-29",
@@ -15730,7 +15730,7 @@
       "type": "listado",
       "strategy": "desktop",
       "score": 100,
-      "lcp": 204,
+      "lcp": 205,
       "tbt": 0,
       "cls": 0
     },
@@ -15753,10 +15753,10 @@
       "env": "prod",
       "type": "listado",
       "strategy": "desktop",
-      "score": 76,
-      "lcp": 1390,
-      "tbt": 409,
-      "cls": 0.05792705254578083
+      "score": 94,
+      "lcp": 1195,
+      "tbt": 133,
+      "cls": 0.0586110825526483
     },
     {
       "date": "2026-12-29",
@@ -15765,9 +15765,9 @@
       "env": "prod",
       "type": "listado",
       "strategy": "mobile",
-      "score": 89,
-      "lcp": 2402,
-      "tbt": 252,
+      "score": 87,
+      "lcp": 2404,
+      "tbt": 288,
       "cls": 0.10618871926216983
     }
   ]
